@@ -3,7 +3,7 @@ title: "ADR-0046: A fixed-length hash digest for projectKey"
 type: decision
 status: Accepted
 date: 2026-12-03
-issue: ""
+issue: 456
 supersedes: ""
 ---
 
